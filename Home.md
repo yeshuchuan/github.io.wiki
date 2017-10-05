@@ -1,2 +1,3 @@
 # Lost and fund
-Group Members: Shuchuan Ye, Yu and lei 
+CSC 473: Web
+Group Members: shuchuan ye
